@@ -1,6 +1,6 @@
-# Verilog Testbench Generator
+# Automatic System Verilog Testbench Generation
 
-A GenAI-powered web application that automatically generates simulation-ready testbenches for Verilog RTL modules.
+An LLM + RAG based framework that automatically generates and evaluates SystemVerilog testbenches from RTL modules.
 
 ## Features
 
